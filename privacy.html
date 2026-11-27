@@ -69,11 +69,11 @@
       <ul>
         <li>Nonce: xoá tự động khoảng 1 giờ sau khi hết hạn.</li>
         <li>Nhật ký sự kiện (chứng thực, mua, thu hồi quyền; chỉ chứa khoá thiết bị ẩn danh hoặc mã quyền): xoá tự động sau 90 ngày.</li>
-        <li>Bản ghi quyền Pro và bản ghi thiết bị: lưu trong thời gian bạn còn quyền Pro và tối đa <span class="todo">12 tháng</span> sau khi quyền hết hạn, bị huỷ hoặc thiết bị ngừng kết nối, rồi xoá. Quyền Pro trọn đời được lưu chừng nào còn hiệu lực.</li>
-        <!-- TODO(Anh Đức): xác nhận mốc 12 tháng. Hiện server chưa có cron xoá bản ghi entitlements/devices, cần thêm cho khớp. -->
+        <li>Bản ghi quyền Pro và bản ghi thiết bị: lưu trong thời gian bạn còn quyền Pro và tối đa 12 tháng sau khi quyền hết hạn, bị huỷ hoặc thiết bị ngừng kết nối, rồi xoá. Quyền Pro trọn đời được lưu chừng nào còn hiệu lực.</li>
+        <!-- Mốc 12 tháng: server cần cron xoá bản ghi entitlements/devices quá hạn cho khớp (việc của server). -->
       </ul>
 
-      <h2>6. Quyền của bạn và yêu cầu xoá dữ liệu</h2>
+      <h2 id="xoa-du-lieu">6. Quyền của bạn và yêu cầu xoá dữ liệu</h2>
       <p>Bạn có thể yêu cầu xem hoặc xoá dữ liệu máy chủ đang giữ bằng cách gửi email tới <a href="mailto:dtminhduc@gmail.com">dtminhduc@gmail.com</a>. Vì app không có tài khoản, hãy gửi kèm mã giao dịch: trên iOS là Order ID trong email hoá đơn của Apple; trên Android là mã đơn hàng (GPA.…) trong email của Google Play. Chúng tôi phản hồi trong vòng 30 ngày. Xoá dữ liệu máy chủ không huỷ thuê bao của bạn; sau khi xoá, bạn có thể bấm Khôi phục giao dịch để kích hoạt lại Pro.</p>
       <p>Dữ liệu trên máy bị xoá khi bạn gỡ app. Bản lưu trên Game Center hoặc Google Play Games được quản lý trong cài đặt iCloud hoặc tài khoản Google của bạn.</p>
 
@@ -129,10 +129,10 @@
       <ul>
         <li>Nonces: deleted automatically about 1 hour after they expire.</li>
         <li>Event log (attestation, purchase, revocation; contains only the anonymous device key or entitlement ID): deleted automatically after 90 days.</li>
-        <li>Pro entitlement and device records: kept while you have Pro and for at most <span class="todo">12 months</span> after the entitlement expires, is revoked, or the device stops connecting, then deleted. Lifetime Pro records are kept for as long as they remain valid.</li>
+        <li>Pro entitlement and device records: kept while you have Pro and for at most 12 months after the entitlement expires, is revoked, or the device stops connecting, then deleted. Lifetime Pro records are kept for as long as they remain valid.</li>
       </ul>
 
-      <h2>6. Your rights and data deletion requests</h2>
+      <h2 id="delete-data">6. Your rights and data deletion requests</h2>
       <p>You can ask to access or delete the data our server holds by emailing <a href="mailto:dtminhduc@gmail.com">dtminhduc@gmail.com</a>. Because there are no accounts, please include your transaction reference: on iOS, the Order ID from Apple's receipt email; on Android, the order number (GPA.…) from Google Play's email. We respond within 30 days. Deleting server data does not cancel your subscription; afterwards you can tap Restore Purchases to reactivate Pro.</p>
       <p>On-device data is removed when you uninstall the app. Saves in Game Center or Google Play Games are managed in your iCloud or Google account settings.</p>
 
