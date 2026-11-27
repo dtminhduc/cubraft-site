@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<!-- Chính sách quyền riêng tư: dùng làm Privacy Policy URL cho App Store, Google Play và link trong app.
+     Nội dung phải khớp với PrivacyInfo.xcprivacy, App Privacy label và Play Data safety. Đổi dữ liệu thu thập thì sửa cả bốn chỗ. -->
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chính sách quyền riêng tư · Privacy Policy — Cubraft</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="index.html">Cub<span>raft</span></a>
+      <nav class="nav">
+        <a href="index.html">Trang chủ · Home</a>
+        <a href="support.html">Hỗ trợ · Support</a>
+        <a href="privacy.html" aria-current="page">Quyền riêng tư · Privacy</a>
+        <a href="terms.html">Điều khoản · Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="lang-switch">
+      <a href="#vi">Tiếng Việt</a>
+      <a href="#en">English</a>
+    </div>
+
+    <!-- Bản tiếng Việt. -->
+    <article class="lang-block" id="vi" lang="vi">
+      <span class="lang-tag">Tiếng Việt</span>
+      <h1>Chính sách quyền riêng tư</h1>
+      <p class="meta">Ứng dụng: Cubraft: Rubik Solver (iOS, iPadOS, Android) · Nhà phát triển: Duc Do · Có hiệu lực từ ngày 28/11/2026</p>
+
+      <h2>Tóm tắt</h2>
+      <ul>
+        <li>Cubraft <strong>không có quảng cáo</strong>, <strong>không dùng SDK phân tích hay theo dõi của bên thứ ba</strong> và <strong>không bán dữ liệu</strong> của bạn.</li>
+        <li>App không có tài khoản riêng. Chúng tôi không thu tên, email, số điện thoại, danh bạ hay vị trí.</li>
+        <li>Camera chỉ dùng để quét màu khối. Ảnh được xử lý hoàn toàn trên máy và không bao giờ gửi đi.</li>
+        <li>Chỉ khi bạn dùng bản Pro, app mới gửi lên máy chủ của chúng tôi dữ liệu giao dịch mua và mã chứng thực thiết bị, để kiểm quyền Pro và chống gian lận.</li>
+      </ul>
+
+      <h2>1. Camera</h2>
+      <p>App chỉ xin quyền camera khi bạn bấm nút Quét. Khung hình được mô hình nhận diện chạy ngay trên máy (Core ML trên iOS, LiteRT trên Android) đọc màu từng ô. Ảnh không được lưu thành tệp, không được tải lên máy chủ và không được chia sẻ với ai. Bạn luôn có thể nhập khối bằng tay mà không cần camera.</p>
+
+      <h2>2. Dữ liệu lưu trên máy</h2>
+      <p>Tiến độ bài học, sao và màn chơi, lịch sử bấm giờ, kỷ lục, công thức đã thuộc và cài đặt được lưu trong bộ nhớ của app trên máy bạn. Bản sao lưu của hệ điều hành (sao lưu iCloud trên iOS, Android Auto Backup trên Android) có thể bao gồm dữ liệu này, theo cài đặt sao lưu của bạn.</p>
+
+      <h2>3. Đồng bộ tiến độ qua Game Center và Google Play Games</h2>
+      <p>Nếu bạn đã đăng nhập Game Center (iOS) hoặc Google Play Games (Android), app lưu một bản tiến độ (dữ liệu trong mục 2) vào tính năng lưu game của nền tảng đó. Bản lưu nằm trong iCloud hoặc tài khoản Google của bạn và do Apple hoặc Google xử lý theo chính sách của họ. Chúng tôi không có quyền truy cập vào tài khoản đó. Bảng xếp hạng và thành tích chỉ hiện biệt danh Game Center hoặc Play Games của bạn. Không đăng nhập thì app vẫn chạy đầy đủ, chỉ là không có bản trên mây.</p>
+      <ul>
+        <li>Chính sách của Apple: <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></li>
+        <li>Chính sách của Google: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+      </ul>
+
+      <h2>4. Dữ liệu gửi lên máy chủ cấp quyền Pro</h2>
+      <p>Để mở và kiểm quyền Pro, app kết nối tới máy chủ <code>cubraft-license</code> của chúng tôi, chạy trên Cloudflare Workers và lưu dữ liệu trong Cloudflare D1. Kết nối luôn được mã hoá (HTTPS). Máy chủ nhận các dữ liệu sau:</p>
+      <ul>
+        <li><strong>Giao dịch mua</strong>: trên iOS là giao dịch StoreKit đã được Apple ký (JWS); trên Android là purchaseToken của Google Play. Máy chủ kiểm giao dịch với Apple hoặc Google rồi lưu: mã sản phẩm, mã giao dịch gốc (Apple) hoặc <em>giá trị băm SHA-256</em> của purchaseToken (Google, không lưu token gốc), môi trường (thật hoặc thử nghiệm), ngày hết hạn và trạng thái huỷ hoặc hoàn tiền.</li>
+        <li><strong>Mã chứng thực thiết bị</strong>: App Attest trên iOS, Play Integrity trên Android. Dùng để xác nhận đây là bản app thật chạy trên thiết bị thật, chưa bị sửa. Máy chủ chỉ đọc kết quả xác minh, không lưu nguyên mã chứng thực.</li>
+        <li><strong>Khoá thiết bị ẩn danh</strong>: trên iOS là mã khoá App Attest và khoá công khai đi kèm; trên Android là một chuỗi ngẫu nhiên app tự tạo khi cài. Khoá này không gắn với tên, email hay số máy của bạn. Máy chủ lưu khoá, nền tảng, bộ đếm chống phát lại, quyền Pro đã gắn và thời điểm lần đầu và lần cuối kết nối.</li>
+        <li><strong>Nonce</strong>: mã ngẫu nhiên dùng một lần, sống 5 phút, để chống phát lại yêu cầu.</li>
+      </ul>
+      <p>Máy chủ cũng nhận thông báo trực tiếp từ Apple (App Store Server Notifications) và Google (Real-time Developer Notifications) khi thuê bao được gia hạn, huỷ, hết hạn hoặc hoàn tiền, để cập nhật quyền Pro.</p>
+      <p><strong>Mục đích duy nhất</strong> của các dữ liệu này là kiểm quyền Pro và chống gian lận. Chúng tôi không dùng chúng để quảng cáo, lập hồ sơ hay theo dõi bạn giữa các app, và không chia sẻ với bên thứ ba ngoài Apple, Google (để xác minh) và Cloudflare (đơn vị vận hành hạ tầng). Máy chủ không lưu địa chỉ IP vào cơ sở dữ liệu. Cloudflare có thể xử lý địa chỉ IP và nhật ký kỹ thuật ngắn hạn khi chuyển yêu cầu, theo <a href="https://www.cloudflare.com/privacypolicy/">chính sách của Cloudflare</a>.</p>
+
+      <h2>5. Thời gian lưu</h2>
+      <ul>
+        <li>Nonce: xoá tự động khoảng 1 giờ sau khi hết hạn.</li>
+        <li>Nhật ký sự kiện (chứng thực, mua, thu hồi quyền; chỉ chứa khoá thiết bị ẩn danh hoặc mã quyền): xoá tự động sau 90 ngày.</li>
+        <li>Bản ghi quyền Pro và bản ghi thiết bị: lưu trong thời gian bạn còn quyền Pro và tối đa <span class="todo">12 tháng</span> sau khi quyền hết hạn, bị huỷ hoặc thiết bị ngừng kết nối, rồi xoá. Quyền Pro trọn đời được lưu chừng nào còn hiệu lực.</li>
+        <!-- TODO(Anh Đức): xác nhận mốc 12 tháng. Hiện server chưa có cron xoá bản ghi entitlements/devices, cần thêm cho khớp. -->
+      </ul>
+
+      <h2>6. Quyền của bạn và yêu cầu xoá dữ liệu</h2>
+      <p>Bạn có thể yêu cầu xem hoặc xoá dữ liệu máy chủ đang giữ bằng cách gửi email tới <a href="mailto:dtminhduc@gmail.com">dtminhduc@gmail.com</a>. Vì app không có tài khoản, hãy gửi kèm mã giao dịch: trên iOS là Order ID trong email hoá đơn của Apple; trên Android là mã đơn hàng (GPA.…) trong email của Google Play. Chúng tôi phản hồi trong vòng 30 ngày. Xoá dữ liệu máy chủ không huỷ thuê bao của bạn; sau khi xoá, bạn có thể bấm Khôi phục giao dịch để kích hoạt lại Pro.</p>
+      <p>Dữ liệu trên máy bị xoá khi bạn gỡ app. Bản lưu trên Game Center hoặc Google Play Games được quản lý trong cài đặt iCloud hoặc tài khoản Google của bạn.</p>
+
+      <h2>7. Trẻ em</h2>
+      <p>Cubraft không hướng tới trẻ em dưới 13 tuổi và chúng tôi không cố ý thu dữ liệu cá nhân của trẻ em dưới 13 tuổi. Nếu bạn cho rằng một trẻ em đã gửi dữ liệu cho chúng tôi, hãy liên hệ email ở trên để chúng tôi xoá.</p>
+
+      <h2>8. Thay đổi chính sách</h2>
+      <p>Khi chính sách thay đổi, chúng tôi cập nhật trang này và ngày hiệu lực ở đầu trang. Nếu thay đổi làm mở rộng dữ liệu thu thập, app sẽ thông báo trước khi áp dụng.</p>
+
+      <h2>9. Liên hệ</h2>
+      <p>Duc Do · <a href="mailto:dtminhduc@gmail.com">dtminhduc@gmail.com</a></p>
+    </article>
+
+    <!-- Bản tiếng Anh. -->
+    <article class="lang-block" id="en" lang="en">
+      <span class="lang-tag">English</span>
+      <h1>Privacy Policy</h1>
+      <p class="meta">App: Cubraft: Rubik Solver (iOS, iPadOS, Android) · Developer: Duc Do · Effective date: November 28, 2026</p>
+
+      <h2>Summary</h2>
+      <ul>
+        <li>Cubraft has <strong>no ads</strong>, uses <strong>no third-party analytics or tracking SDKs</strong>, and <strong>does not sell</strong> your data.</li>
+        <li>The app has no account system. We do not collect your name, email, phone number, contacts or location.</li>
+        <li>The camera is used only to scan cube colors. Images are processed entirely on your device and are never uploaded.</li>
+        <li>Only when you use Pro does the app send purchase data and a device attestation to our server, to verify your Pro entitlement and prevent fraud.</li>
+      </ul>
+
+      <h2>1. Camera</h2>
+      <p>The app asks for camera access only when you tap Scan. Frames are read by an on-device recognition model (Core ML on iOS, LiteRT on Android) to detect sticker colors. Images are not saved to files, not uploaded to any server and not shared with anyone. You can always enter your cube by hand without the camera.</p>
+
+      <h2>2. Data stored on your device</h2>
+      <p>Lesson progress, stars and unlocked levels, timer history, records, learned algorithms and settings are stored in the app's storage on your device. Your operating system's backup (iCloud Backup on iOS, Android Auto Backup on Android) may include this data, depending on your backup settings.</p>
+
+      <h2>3. Progress sync via Game Center and Google Play Games</h2>
+      <p>If you are signed in to Game Center (iOS) or Google Play Games (Android), the app saves a copy of your progress (the data in section 2) using that platform's saved-games feature. The save lives in your iCloud or Google account and is handled by Apple or Google under their own policies. We have no access to those accounts. Leaderboards and achievements show only your Game Center or Play Games nickname. If you are not signed in, the app still works fully; there is simply no cloud copy.</p>
+      <ul>
+        <li>Apple's policy: <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></li>
+        <li>Google's policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+      </ul>
+
+      <h2>4. Data sent to the Pro license server</h2>
+      <p>To unlock and verify Pro, the app connects to our <code>cubraft-license</code> server, which runs on Cloudflare Workers and stores data in Cloudflare D1. Connections are always encrypted (HTTPS). The server receives:</p>
+      <ul>
+        <li><strong>Purchase transactions</strong>: on iOS, the Apple-signed StoreKit transaction (JWS); on Android, the Google Play purchaseToken. The server verifies the transaction with Apple or Google and stores: product ID, original transaction ID (Apple) or a <em>SHA-256 hash</em> of the purchaseToken (Google; the raw token is not stored), environment (production or test), expiry date, and cancellation or refund status.</li>
+        <li><strong>Device attestation</strong>: App Attest on iOS, Play Integrity on Android. Used to confirm that a genuine, unmodified copy of the app is running on a real device. The server reads only the verification result and does not keep the raw attestation.</li>
+        <li><strong>Anonymous device key</strong>: on iOS, the App Attest key ID and its public key; on Android, a random string the app generates at install. This key is not linked to your name, email or phone number. The server stores the key, platform, an anti-replay counter, the linked Pro entitlement, and first-seen and last-seen times.</li>
+        <li><strong>Nonce</strong>: a random single-use code valid for 5 minutes, used to prevent replayed requests.</li>
+      </ul>
+      <p>The server also receives notifications directly from Apple (App Store Server Notifications) and Google (Real-time Developer Notifications) when a subscription renews, is cancelled, expires or is refunded, in order to update your Pro entitlement.</p>
+      <p>The <strong>sole purpose</strong> of this data is verifying Pro entitlements and preventing fraud. We do not use it for advertising, profiling or tracking you across apps, and we do not share it with third parties other than Apple and Google (for verification) and Cloudflare (our infrastructure provider). The server does not store IP addresses in its database. Cloudflare may process IP addresses and short-lived technical logs while routing requests, under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>.</p>
+
+      <h2>5. Retention</h2>
+      <ul>
+        <li>Nonces: deleted automatically about 1 hour after they expire.</li>
+        <li>Event log (attestation, purchase, revocation; contains only the anonymous device key or entitlement ID): deleted automatically after 90 days.</li>
+        <li>Pro entitlement and device records: kept while you have Pro and for at most <span class="todo">12 months</span> after the entitlement expires, is revoked, or the device stops connecting, then deleted. Lifetime Pro records are kept for as long as they remain valid.</li>
+      </ul>
+
+      <h2>6. Your rights and data deletion requests</h2>
+      <p>You can ask to access or delete the data our server holds by emailing <a href="mailto:dtminhduc@gmail.com">dtminhduc@gmail.com</a>. Because there are no accounts, please include your transaction reference: on iOS, the Order ID from Apple's receipt email; on Android, the order number (GPA.…) from Google Play's email. We respond within 30 days. Deleting server data does not cancel your subscription; afterwards you can tap Restore Purchases to reactivate Pro.</p>
+      <p>On-device data is removed when you uninstall the app. Saves in Game Center or Google Play Games are managed in your iCloud or Google account settings.</p>
+
+      <h2>7. Children</h2>
+      <p>Cubraft is not directed to children under 13, and we do not knowingly collect personal data from children under 13. If you believe a child has sent us data, contact us at the email above and we will delete it.</p>
+
+      <h2>8. Changes</h2>
+      <p>When this policy changes, we update this page and the effective date at the top. If a change expands the data we collect, the app will tell you before it takes effect.</p>
+
+      <h2>9. Contact</h2>
+      <p>Duc Do · <a href="mailto:dtminhduc@gmail.com">dtminhduc@gmail.com</a></p>
+    </article>
+  </main>
+
+  <footer>
+    <p>© 2026 Duc Do · <a href="mailto:dtminhduc@gmail.com">dtminhduc@gmail.com</a></p>
+    <p>Rubik's® là nhãn hiệu của Spin Master. Cubraft không liên kết với Spin Master.</p>
+    <p lang="en">Rubik's® is a trademark of Spin Master. Cubraft is not affiliated with Spin Master.</p>
+  </footer>
+</body>
+</html>
